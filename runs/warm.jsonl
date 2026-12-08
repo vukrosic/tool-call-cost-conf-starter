@@ -1,0 +1,8 @@
+{"tag": "w-s500-f0.2-k1.0", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 500, "sft_tool_frac": 0.2, "sft_known": 1.0, "tool_cost": 0}}
+{"tag": "w-s500-f0.2-k0.5", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 500, "sft_tool_frac": 0.2, "sft_known": 0.5, "tool_cost": 0}}
+{"tag": "w-s500-f0.5-k1.0", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 500, "sft_tool_frac": 0.5, "sft_known": 1.0, "tool_cost": 0}}
+{"tag": "w-s500-f0.5-k0.5", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 500, "sft_tool_frac": 0.5, "sft_known": 0.5, "tool_cost": 0}}
+{"tag": "w-s1000-f0.2-k1.0", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 1000, "sft_tool_frac": 0.2, "sft_known": 1.0, "tool_cost": 0}}
+{"tag": "w-s1000-f0.2-k0.5", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 1000, "sft_tool_frac": 0.2, "sft_known": 0.5, "tool_cost": 0}}
+{"tag": "w-s1000-f0.5-k1.0", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 1000, "sft_tool_frac": 0.5, "sft_known": 1.0, "tool_cost": 0}}
+{"tag": "w-s1000-f0.5-k0.5", "script": "grpo.py", "args": {"tool": 1, "lr": 0.0003, "steps": 1, "neval": 50, "keval": 4, "sft": 1000, "sft_tool_frac": 0.5, "sft_known": 0.5, "tool_cost": 0}}
